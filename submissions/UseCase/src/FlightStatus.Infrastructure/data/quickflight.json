@@ -1,0 +1,72 @@
+[
+  {
+    "flightNumber": "SR123",
+    "date": "2026-07-28",
+    "rawStatus": "DELAYED",
+    "scheduledDepartureUtc": "2026-07-28T12:00:00Z",
+    "actualDepartureUtc": "2026-07-28T12:35:00Z",
+    "scheduledArrivalUtc": "2026-07-28T15:00:00Z",
+    "actualArrivalUtc": null,
+    "terminal": null,
+    "gate": null,
+    "delayReason": null,
+    "lastUpdatedUtc": "2026-07-28T13:00:00Z",
+    "isUsable": true
+  },
+  {
+    "flightNumber": "SR456",
+    "date": "2026-07-28",
+    "rawStatus": "ON_TIME",
+    "scheduledDepartureUtc": "2026-07-28T08:00:00Z",
+    "actualDepartureUtc": null,
+    "scheduledArrivalUtc": "2026-07-28T10:30:00Z",
+    "actualArrivalUtc": null,
+    "terminal": null,
+    "gate": null,
+    "delayReason": null,
+    "lastUpdatedUtc": "2026-07-28T07:55:00Z",
+    "isUsable": true
+  },
+  {
+    "flightNumber": "SR789",
+    "date": "2026-07-28",
+    "rawStatus": "CANCELLED",
+    "scheduledDepartureUtc": "2026-07-28T14:00:00Z",
+    "actualDepartureUtc": null,
+    "scheduledArrivalUtc": "2026-07-28T16:30:00Z",
+    "actualArrivalUtc": null,
+    "terminal": null,
+    "gate": null,
+    "delayReason": null,
+    "lastUpdatedUtc": "2026-07-28T09:50:00Z",
+    "isUsable": true
+  },
+  {
+    "flightNumber": "SR321",
+    "date": "2026-07-28",
+    "rawStatus": "DIVERTED",
+    "scheduledDepartureUtc": "2026-07-28T09:00:00Z",
+    "actualDepartureUtc": null,
+    "scheduledArrivalUtc": "2026-07-28T11:00:00Z",
+    "actualArrivalUtc": null,
+    "terminal": null,
+    "gate": null,
+    "delayReason": null,
+    "lastUpdatedUtc": "2026-07-28T11:30:00Z",
+    "isUsable": true
+  },
+  {
+    "flightNumber": "SR001",
+    "date": "2026-07-28",
+    "rawStatus": null,
+    "scheduledDepartureUtc": null,
+    "actualDepartureUtc": null,
+    "scheduledArrivalUtc": null,
+    "actualArrivalUtc": null,
+    "terminal": null,
+    "gate": null,
+    "delayReason": null,
+    "lastUpdatedUtc": null,
+    "isUsable": false
+  }
+]

@@ -1,0 +1,40 @@
+# Visual Studio
+.vs/
+**/.vs/
+
+# Build output
+bin/
+obj/
+**/bin/
+**/obj/
+
+# Visual Studio files
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# VS Code
+.vscode/
+
+# Rider
+.idea/
+
+# NuGet
+packages/
+
+# Test Results
+TestResults/
+
+# Node
+node_modules/
+
+# Angular
+dist/
+
+# Logs
+*.log
+
+# OS files
+Thumbs.db
+.DS_Stores

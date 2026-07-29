@@ -1,0 +1,7 @@
+<Solution>
+  <Project Path="src/FlightStatus.Domain/FlightStatus.Domain.csproj" />
+  <Project Path="src/FlightStatus.Application/FlightStatus.Application.csproj" />
+  <Project Path="src/FlightStatus.Infrastructure/FlightStatus.Infrastructure.csproj" />
+  <Project Path="src/FlightStatus.Api/FlightStatus.Api.csproj" />
+  <Project Path="tests/FlightStatus.UnitTests/FlightStatus.UnitTests.csproj" />
+</Solution>
